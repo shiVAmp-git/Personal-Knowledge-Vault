@@ -1,0 +1,11 @@
+:root {
+    --primary-color: #101014
+}
+
+body{
+    background-color: var(--primary-color);
+    
+}
+nav{
+    background-color: var(--primary-color);
+}
